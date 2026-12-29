@@ -1,0 +1,19 @@
+# DefectXAI: direct runtime dependencies and notebook tools
+# Recorded experiment: Python 3.13.18, Linux x86_64, CPU.
+# The runtime reported NumPy 2.1.3; the package inventory also contained 1.26.4.
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+numpy==2.1.3
+pandas==2.3.3
+scipy==1.16.3
+scikit-learn==1.6.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+torch==2.11.0+cpu
+optuna==5.1.0
+joblib==1.6.0
+matplotlib==3.10.0
+Jinja2==3.1.6
+ipython==7.34.0
+ipykernel==6.17.1
+jupyterlab==4.5.11
